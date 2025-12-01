@@ -1,0 +1,40 @@
+                   Universidad Técnica Particular de Loja
+ 
+Nombre: Jhonatan Javier Chuquirima Sarango 
+Materia: Fundamentos de programación
+
+Problemática
+Un librería desea optimizar su sistema de facturación y análisis de ventas.
+
+Entrada 
+
+Numero total de ventas 
+Nombres y apellidos del cliente 
+Cantidad de libros 
+Precio unitario 
+
+Procesos
+
+     Descuentos
+
+     1 libro=5%
+     2 o 3 libros=10%
+     4 o 5 libros=30%
+     6 o mas libros=40%
+
+Subtotal 
+Subtotal=precio*cantidad de libros
+
+Total
+Total=subtotal- descuento
+
+Guardar todo en arreglos
+Calcular el promedio de las ventas
+Determinar la venta mas alta y la venta mas baja 
+
+Salida 
+Mostrar datos al cliente
+Mostrar el total a pagar para cada cliente
+Mostrar promedio de ventas
+Mostrar venta mas alta y mas baja
+
